@@ -1,0 +1,20 @@
+export default {
+  testEnvironment: 'node',
+  transform: {},
+  testMatch: ['**/tests/**/*.test.js'],
+  testPathIgnorePatterns: ['/node_modules/', '/\\.internal/'],
+  collectCoverageFrom: [
+    'src/filter.js',
+    'src/chunk.js',
+    'src/slice.js',
+    'src/toInteger.js',
+    'src/toFinite.js',
+    'src/toNumber.js',
+    'src/map.js',
+    'src/upperFirst.js',
+    'src/capitalize.js',
+    'src/toString.js',
+  ],
+  coveragePathIgnorePatterns: ['/node_modules/', '/\\.internal/'],
+  coverageReporters: ['text', 'html', 'lcovonly'],
+}

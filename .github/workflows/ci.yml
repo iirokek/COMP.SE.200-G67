@@ -1,0 +1,12 @@
+name: CI
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  unit-tests:
+    uses: ./.github/workflows/unit_tests.yml
+  test-coverage:
+    uses: ./.github/workflows/test_coverage.yml
