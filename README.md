@@ -1,3 +1,4 @@
+[![Coverage Status](https://coveralls.io/repos/github/iirokek/COMP.SE.200-G67/badge.svg)](https://coveralls.io/github/iirokek/COMP.SE.200-G67)
 # Student template
 
 ## Purpose of this repository
