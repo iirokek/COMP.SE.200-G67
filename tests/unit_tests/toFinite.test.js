@@ -24,4 +24,9 @@ describe('toFinite', () => {
 
     expect(result).toBe(0)
   })
+  test('converts negative Infinity to finite number', () => {
+    const result = toFinite(-Infinity)
+
+    expect(result).toBe(-Number.MAX_VALUE)
+  })
 })

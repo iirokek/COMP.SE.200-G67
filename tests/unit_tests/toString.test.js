@@ -24,4 +24,15 @@ describe('toString', () => {
 
     expect(result).toBe('')
   })
+    test('converts negative zero to string', () => {
+    const result = toString(-0)
+
+    expect(result).toBe('-0')
+  })
+
+  test('converts a symbol to string', () => {
+    const result = toString(Symbol('food'))
+
+    expect(result).toBe('Symbol(food)')
+  })
 })

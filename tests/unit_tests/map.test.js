@@ -30,4 +30,9 @@ describe('map', () => {
 
     expect(result).toStrictEqual([0, 1, 2])
   })
+  test('handles null input', () => {
+    const result = map(null, number => number * 2)
+
+    expect(result).toStrictEqual([])
+  })
 })
